@@ -75,6 +75,39 @@ def domains(feature):
     return tags or ["待分类"]
 
 
+def change_detail(feature, sentences):
+    # A broad label in the introduction may have a more specific mention later.
+    stem = re.sub(r"(?:使用)?(?:体验|功能|性能|模式)$", "", feature)
+    if len(stem) < 2:
+        stem = feature
+    choices = []
+    for sentence in sentences:
+        for clause in re.split(r"[，；]", sentence):
+            for part in clause.split("、"):
+                if stem not in part:
+                    continue
+                part = re.sub(r"^.*?(?:功能包括|功能包含|优化包括|新增包括)", "", part)
+                part = re.sub(r"^(?:此外|此外还|还有|并且|以及|同时|并)", "", part).strip()
+                # Skip a repeated label or a list heading with no new information.
+                remainder = part.replace(feature, "").replace(stem, "")
+                remainder = re.sub(r"新增|优化|升级|改善|支持|实现|提升|体验|功能|等|包括|方面|还有", "", remainder)
+                if len(remainder.strip(" ：:")) < 2:
+                    continue
+                if re.search(r"[和与]", part) and not re.search(r"支持|通过|实现|升级至|自动|可以", part):
+                    continue
+                if len(part) > 150:
+                    continue
+                score = 3 if re.search(r"升级至|升级到|升级为|可通过|允许|能够|可在|自动|Ver\.|\d+秒", part, re.I) else 1
+                choices.append((score, part))
+            # Keep a following explanatory clause only for a single named topic.
+        match = re.search(re.escape(feature) + r"(?:功能)?[，：:]((?:用户|车主|车辆|驾驶员|系统|可以|可在|可通过|支持|能够|可自动)[^，；]{4,90})", sentence)
+        if match and "、" not in sentence[:match.start()+len(feature)]:
+            choices.append((4, feature + "：" + match[1]))
+    if choices:
+        return max(choices, key=lambda pair: pair[0])[1]
+    return ""
+
+
 def features(paragraphs):
     result = {}
     for paragraph in paragraphs:
@@ -89,7 +122,9 @@ def features(paragraphs):
                         continue
                     if 2 <= len(feature) <= 40 and not re.fullmatch(r"[共约超\d\s]+[项个种].*", feature):
                         result.setdefault(feature, action)
-    return [{"feature": f, "action": a, "domains": domains(f)} for f, a in result.items()]
+    sentences = [sentence for p in paragraphs for sentence in re.split(r"[。！？\n]", p)]
+    return [{"feature": f, "action": a, "domains": domains(f),
+             "detail": change_detail(f, sentences)} for f, a in result.items()]
 
 
 def collect(item, headers):
@@ -114,7 +149,8 @@ def main():
     headers = {"User-Agent": "Mozilla/5.0 (compatible; OTA-Monitor/1.0)", **source.get("headers", {})}
     history = {a["url"]: a for a in json.loads(OUTPUT.read_text())} if OUTPUT.exists() else {}
     cutoff = (date.today() - timedelta(days=args.days - 1)).isoformat()
-    pending = {}
+    pending = {a["url"]: (a["date"], a["title"], a["url"]) for a in history.values()
+               if any("detail" not in f for f in a["features"])}
     seen = set()
     while url and url not in seen:
         seen.add(url)
@@ -131,13 +167,21 @@ def main():
         for job, item in jobs.items():
             try:
                 article = job.result()
-                history[article["url"]] = article
+                if article["features"] or article["url"] not in history:
+                    history[article["url"]] = article
             except (OSError, ValueError) as exc:
                 logging.warning("抓取失败 %s: %s", item[2], exc)
                 failed += 1
     if pending and failed == len(pending):
         raise SystemExit("全部详情页抓取失败")
     articles = sorted(history.values(), key=lambda a: (a["date"], a["url"]), reverse=True)
+    supplements = json.loads((ROOT / "config/detail_sources.json").read_text())
+    for article in articles:
+        extra = supplements.get(article["url"], {})
+        for feature in article["features"]:
+            text = extra.get("details", {}).get(feature["feature"])
+            if text:
+                feature.update(detail=text, detail_source=extra["source"])
     tmp = OUTPUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(articles, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     tmp.replace(OUTPUT)

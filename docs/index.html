@@ -3,6 +3,7 @@
 <title>车企 OTA 功能查询</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#182432;font:16px/1.55 system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:32px 4vw}h1{margin:0}header p{color:#536372}section{display:flex;gap:12px;flex-wrap:wrap;align-items:end}label{display:grid;gap:4px;font-size:.9rem}input,select,button{padding:8px;border:1px solid #aab5bf;border-radius:5px;background:white;color:inherit;font:inherit}button{cursor:pointer;background:#204b61;color:white}button:disabled{opacity:.55}article{overflow:auto;max-height:65vh}table{width:100%;border-collapse:separate;border-spacing:0;background:white;font-size:.93rem}th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #e0e5e9}th{position:sticky;top:0;background:#e4ebef;white-space:nowrap}td:first-child{white-space:nowrap}a{color:#165b82}#status{font-variant-numeric:tabular-nums}
+td:nth-child(6){min-width:15em;max-width:34em}td:last-child{min-width:9em}
 </style>
 <main><header><h1>车企 OTA 功能查询</h1><p>汽车之家报道的功能线索，按报道日期排列。功能及分类由规则提取，可打开原文复核。</p></header>
 <section aria-label="筛选条件">
@@ -12,7 +13,7 @@
 <label>报道日期从<input type="date" id="start"></label><label>至<input type="date" id="end"></label>
 <button id="download" disabled>导出筛选结果 CSV</button></section>
 <p id="status" role="status">正在读取报道…</p><article><table><thead><tr>
-<th>报道日期</th><th>品牌</th><th>OTA 版本</th><th>变化</th><th>功能</th><th>功能域</th><th>原文</th>
+<th>报道日期</th><th>品牌</th><th>OTA 版本</th><th>变化</th><th>功能</th><th>具体更新内容</th><th>功能域</th><th>原文</th>
 </tr></thead><tbody></tbody></table></article></main>
 <script>
 const byId = id => document.getElementById(id);
@@ -20,21 +21,25 @@ const inputs = ["q","brand","domain","start","end"].map(byId);
 const normalize = s => s.toLowerCase().replace(/\s+/g,"");
 let rows = [], shown = [];
 function columns(r) {
-  return [r.date,r.brand,r.version || "未说明",r.action,r.feature,r.domains.join("、"),r.title,r.url];
+  return [r.date,r.brand,r.version || "未说明",r.action,r.feature,r.detail || "暂未提取到更具体的说明",r.domains.join("、"),r.title,r.url,r.detail_source || ""];
 }
 function render() {
   const [query,brand,domain,start,end] = inputs.map(el => el.value);
   shown = rows.filter(r => (!brand || r.brand === brand) && (!domain || r.domains.includes(domain))
     && (!start || r.date >= start) && (!end || r.date <= end)
-    && normalize([r.brand,r.version,r.feature,...r.domains].join(" ")).includes(normalize(query)));
+    && normalize([r.brand,r.version,r.feature,r.detail,...r.domains].join(" ")).includes(normalize(query)));
   const body = document.querySelector("tbody");
   body.replaceChildren();
   for (const row of shown) {
     const tr = body.insertRow();
-    for (const value of columns(row).slice(0,6)) tr.insertCell().textContent = value;
+    for (const value of columns(row).slice(0,7)) tr.insertCell().textContent = value;
     const link = document.createElement("a");
     link.href = row.url; link.textContent = row.title; link.target = "_blank"; link.rel = "noopener noreferrer";
-    tr.insertCell().append(link);
+    const sources = tr.insertCell(); sources.append(link);
+    if (row.detail_source) {
+      const extra = document.createElement("a"); extra.href = row.detail_source; extra.target = "_blank"; extra.rel = "noopener noreferrer"; extra.textContent = "补充报道";
+      sources.append(document.createElement("br"),extra);
+    }
   }
   byId("status").textContent = shown.length + " 条记录 · " + new Set(shown.map(r => r.url)).size + " 篇报道";
   byId("download").disabled = !shown.length;
@@ -44,7 +49,7 @@ function csvCell(value) {
   return '"' + text.replaceAll('"','""') + '"';
 }
 byId("download").onclick = () => {
-  const lines = [["报道日期","品牌","OTA版本","变化","功能","功能域","报道标题","原文链接"],...shown.map(columns)];
+  const lines = [["报道日期","品牌","OTA版本","变化","功能","具体更新内容","功能域","报道标题","原文链接","补充报道链接"],...shown.map(columns)];
   const blob = new Blob(["\uFEFF" + lines.map(line => line.map(csvCell).join(",")).join("\r\n")],{type:"text/csv;charset=utf-8"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "OTA功能明细.csv"; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
