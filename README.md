@@ -1,73 +1,22 @@
-# OTA Monitor
+# 车企 OTA 功能查询
 
-一个可自动运行的竞品 OTA 情报机器人：定时抓取公开更新信息，自动去重和分类，并生成可在线浏览的静态网页。
-
-## 这版能做什么
-
-- 读取 `config/sources.json` 中配置的 RSS、JSON 和基础 HTML 信息源
-- 将新条目按竞品、功能域、更新类型自动分类
-- 保留原始链接、抓取时间和分类依据，方便人工复核
-- 将结果生成到 `docs/index.html`；开启 GitHub Pages 后可直接在线查看
-- 通过 GitHub Actions 每天自动运行，也可在 Actions 页面手动触发
-
-> 首次运行使用 `data/demo_updates.json` 生成演示页面，确保项目克隆后即可预览。它们是演示数据，不是竞品事实记录。接入真实来源后，演示数据会在第一次真实抓取时自动被替换。
+采集汽车之家「车辆 OTA 资讯」专题，每篇报道保留日期、原文链接和标题，并从正文按动作词提取功能线索。网页支持关键词、品牌、功能域和报道日期筛选，CSV 导出当前筛选结果。
 
 ## 本地运行
 
-无需安装第三方依赖（Python 3.10+）：
+需要 Python 3.10+ 和可访问汽车之家的网络。网页采集器使用 Python 标准库。
 
-```bash
-python -m src.ota_monitor --demo
+```sh
 python -m src.ota_monitor
+python -m http.server 8000 --directory docs
 ```
 
-生成文件：
+浏览器打开 http://localhost:8000 。默认扫描近 90 天的列表并保留已积累的历史数据。可用 `--days 7` 缩小扫描窗口。文章以规范化链接去重，已提取功能的报道不会重复入库，未提取到功能的报道会在扫描窗口内重试。若报道后来修改，已成功收录的内容不会自动重采。
 
-```text
-docs/index.html       # GitHub Pages 页面
-data/ota_updates.json # 结构化历史条目
-```
+## 自动更新
 
-## 接入真实来源
+`Update OTA monitor` 每天北京时间 09:15 计划运行，写回 `docs/updates.json`。GitHub Pages 的发布来源选 main 分支的 /docs 目录即可展示网页。旧的飞书推送任务和它的历史文件独立运行。
 
-首期已接入汽车之家的 [车辆 OTA 资讯专题](https://www.autohome.com.cn/31107/0/1/conjunction.html#pvareaid=6867404)。页面会保留每条信息的原始文章链接，便于复核；后续可在 `config/sources.json` 增加官方公告或其他来源。
+## 数据口径
 
-每个来源支持：
-
-```json
-{
-  "brand": "品牌名",
-  "name": "来源名称",
-  "url": "https://example.com/feed.xml",
-  "type": "rss"
-}
-```
-
-- `rss`：RSS / Atom 订阅源，推荐优先使用，稳定性最高。
-- `json`：返回数组或 `items` / `data` 数组的公开 JSON 接口。
-- `html`：为没有订阅源的公开发布页提供基础抓取；建议后续针对具体站点补充解析器。
-- `autohome_ota`：汽车之家 OTA 专题页专用解析器，提取包含 OTA、升级、车机、智驾等关键词的文章线索。
-
-为了保证信息可信，页面会显示来源链接和抓取时间；机器只负责收集、归类和摘要，不会把无法验证的信息写成结论。
-
-## 自动发布网页
-
-1. 在仓库 **Settings → Pages** 中，选择 **Deploy from a branch**。
-2. 选择分支 `main` 和目录 `/docs`，保存。
-3. 在仓库 **Settings → Actions → General** 中，确保 Workflow permissions 允许 **Read and write permissions**。
-4. 在 Actions 页面手动运行一次 **Update OTA monitor** 工作流。
-
-工作流每天 09:15（北京时间）更新一次，也可以在 Actions 页面随时手动运行。
-
-## 分类规则
-
-`config/taxonomy.json` 是可维护的分类词表。默认分类包含：智能驾驶、导航与地图、座舱交互、语音与 AI、娱乐生态、能源补给、连接与账号、性能稳定性。每条记录也会标出更新类型：新功能、体验优化、问题修复或其他。
-
-## 后续演进
-
-这个版本先替代「收集 → 整理 → 归类 → 更新周报页面」的重复劳动。后续可以增加：
-
-- 接入公司可用的大模型，对条目生成更精细的摘要和影响判断；
-- 为各竞品编写专属解析器，提高网页抓取准确率；
-- 推送到飞书文档或群消息；
-- 增加功能对比、趋势和竞品覆盖率看板。
+日期表示报道发表日期。品牌和版本从标题识别，功能域取自 `config/taxonomy.json`。规则按原文动作词及列举项拆分，可能漏项、拆分不准或将同义描述分别收录。未解析到功能的报道标为待复核。统计行数表示功能线索条数，并非厂商正式发布的功能总数。

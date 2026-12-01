@@ -12,6 +12,10 @@ on:
     # 01:15 UTC = 09:15 Beijing time
     - cron: "15 1 * * *"
 
+concurrency:
+  group: ota-report-publish
+  cancel-in-progress: false
+
 permissions:
   contents: write
 
@@ -31,6 +35,6 @@ jobs:
         run: |
           git config user.name "ota-monitor[bot]"
           git config user.email "ota-monitor[bot]@users.noreply.github.com"
-          git add data/ota_updates.json docs/index.html
+          git add docs/updates.json
           git diff --cached --quiet || git commit -m "chore: update OTA intelligence report"
           git push
