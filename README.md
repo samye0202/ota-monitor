@@ -4,7 +4,7 @@
 
 ## 本地运行
 
-需要 Python 3.10+ 和可访问汽车之家的网络。网页采集器使用 Python 标准库。
+需要 Python 3.10+、Pillow、Tesseract 及 chi_sim、eng 语言包。Ubuntu 可运行 `sudo apt-get install tesseract-ocr tesseract-ocr-chi-sim tesseract-ocr-eng`，再运行 `python -m pip install Pillow`。
 
 ```sh
 python -m src.ota_monitor
@@ -20,3 +20,5 @@ python -m http.server 8000 --directory docs
 ## 数据口径
 
 日期表示报道发表日期。品牌和版本从标题识别，功能域取自 `config/taxonomy.json`。规则按原文动作词及列举项拆分，可能漏项、拆分不准或将同义描述分别收录。未解析到功能的报道标为待复核。统计行数表示功能线索条数，并非厂商正式发布的功能总数。
+
+具体更新内容只收录对应标题下的配图原文，保留换行。OCR 自动匹配海报标题与相邻说明，人工核对的配图转录优先。暂无匹配时显示「暂无配图说明」。

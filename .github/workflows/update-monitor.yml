@@ -29,6 +29,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+      - name: Install Chinese poster OCR
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y tesseract-ocr tesseract-ocr-chi-sim tesseract-ocr-eng
+          python -m pip install 'Pillow>=10,<13'
       - name: Collect OTA notices and build site
         run: python -m src.ota_monitor
       - name: Commit updated intelligence report

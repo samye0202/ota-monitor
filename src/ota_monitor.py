@@ -2,6 +2,7 @@
 import argparse
 import json
 import logging
+import subprocess
 import re
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
@@ -10,6 +11,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 from urllib.request import Request, urlopen
+
+from .poster import extract, image_url
 
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "docs/updates.json"
@@ -49,8 +52,11 @@ class Paragraphs(HTMLParser):
         super().__init__()
         self.parts = None
         self.paragraphs = []
+        self.images = []
 
     def handle_starttag(self, tag, attrs):
+        if tag == "img":
+            self.images.append(dict(attrs))
         if tag == "p" and "editor-paragraph" in dict(attrs).get("class", "").split():
             self.parts = []
 
@@ -75,39 +81,6 @@ def domains(feature):
     return tags or ["待分类"]
 
 
-def change_detail(feature, sentences):
-    # A broad label in the introduction may have a more specific mention later.
-    stem = re.sub(r"(?:使用)?(?:体验|功能|性能|模式)$", "", feature)
-    if len(stem) < 2:
-        stem = feature
-    choices = []
-    for sentence in sentences:
-        for clause in re.split(r"[，；]", sentence):
-            for part in clause.split("、"):
-                if stem not in part:
-                    continue
-                part = re.sub(r"^.*?(?:功能包括|功能包含|优化包括|新增包括)", "", part)
-                part = re.sub(r"^(?:此外|此外还|还有|并且|以及|同时|并)", "", part).strip()
-                # Skip a repeated label or a list heading with no new information.
-                remainder = part.replace(feature, "").replace(stem, "")
-                remainder = re.sub(r"新增|优化|升级|改善|支持|实现|提升|体验|功能|等|包括|方面|还有", "", remainder)
-                if len(remainder.strip(" ：:")) < 2:
-                    continue
-                if re.search(r"[和与]", part) and not re.search(r"支持|通过|实现|升级至|自动|可以", part):
-                    continue
-                if len(part) > 150:
-                    continue
-                score = 3 if re.search(r"升级至|升级到|升级为|可通过|允许|能够|可在|自动|Ver\.|\d+秒", part, re.I) else 1
-                choices.append((score, part))
-            # Keep a following explanatory clause only for a single named topic.
-        match = re.search(re.escape(feature) + r"(?:功能)?[，：:]((?:用户|车主|车辆|驾驶员|系统|可以|可在|可通过|支持|能够|可自动)[^，；]{4,90})", sentence)
-        if match and "、" not in sentence[:match.start()+len(feature)]:
-            choices.append((4, feature + "：" + match[1]))
-    if choices:
-        return max(choices, key=lambda pair: pair[0])[1]
-    return ""
-
-
 def features(paragraphs):
     result = {}
     for paragraph in paragraphs:
@@ -122,20 +95,35 @@ def features(paragraphs):
                         continue
                     if 2 <= len(feature) <= 40 and not re.fullmatch(r"[共约超\d\s]+[项个种].*", feature):
                         result.setdefault(feature, action)
-    sentences = [sentence for p in paragraphs for sentence in re.split(r"[。！？\n]", p)]
-    return [{"feature": f, "action": a, "domains": domains(f),
-             "detail": change_detail(f, sentences)} for f, a in result.items()]
+    return [{"feature": f, "action": a, "domains": domains(f), "detail": ""} for f, a in result.items()]
 
 
 def collect(item, headers):
     day, title, url = item
     parser = Paragraphs()
-    parser.feed(fetch(url, headers))
+    html = fetch(url, headers)
+    parser.feed(html)
+    candidates = features(parser.paragraphs)
+    # Restrict images to the news body, excluding headers and recommendations.
+    anchors = list(re.finditer(r'<p\b[^>]*\beditor-paragraph\b[^>]*>', html, re.I))
+    pictures = Paragraphs()
+    if anchors:
+        stop = re.search(r'</article>|class=["\'][^"\']*(?:article-footer|article-bottom|recommend)', html[anchors[-1].end():], re.I)
+        end = anchors[-1].end() + stop.start() if stop else html.find("<script", anchors[-1].end())
+        pictures.feed(html[anchors[0].start():end if end > 0 else len(html)])
+    urls = [image_url(attrs, url) for attrs in pictures.images]
+    matches = extract([u for u in urls if u], candidates, headers)
+    by_name = {f["feature"]: f for f in candidates}
+    for name, (detail, source, action) in matches.items():
+        if name not in by_name:
+            by_name[name] = dict(feature=name, action=action, domains=domains(name))
+            candidates.append(by_name[name])
+        by_name[name].update(detail=detail, detail_source=source, detail_method="ocr")
     brand = next((b for b in BRANDS if b in title), "")
     brand = brand or next((b for alias, b in ALIASES.items() if alias in title), "待识别")
     version = re.search(r"\bOTA\s*[vV]?\s*(\d+(?:\.\d+)+)", title, re.I)
     return dict(date=day, title=title, url=url, brand=brand, version=version[1] if version else "",
-                features=features(parser.paragraphs))
+                features=candidates, poster_checked=bool(pictures.images))
 
 
 def main():
@@ -150,7 +138,7 @@ def main():
     history = {a["url"]: a for a in json.loads(OUTPUT.read_text())} if OUTPUT.exists() else {}
     cutoff = (date.today() - timedelta(days=args.days - 1)).isoformat()
     pending = {a["url"]: (a["date"], a["title"], a["url"]) for a in history.values()
-               if any("detail" not in f for f in a["features"])}
+               if not a.get("poster_checked")}
     seen = set()
     while url and url not in seen:
         seen.add(url)
@@ -169,19 +157,19 @@ def main():
                 article = job.result()
                 if article["features"] or article["url"] not in history:
                     history[article["url"]] = article
-            except (OSError, ValueError) as exc:
+            except (OSError, ValueError, subprocess.SubprocessError) as exc:
                 logging.warning("抓取失败 %s: %s", item[2], exc)
                 failed += 1
     if pending and failed == len(pending):
         raise SystemExit("全部详情页抓取失败")
     articles = sorted(history.values(), key=lambda a: (a["date"], a["url"]), reverse=True)
-    supplements = json.loads((ROOT / "config/detail_sources.json").read_text())
+    verified = json.loads((ROOT / "config/detail_sources.json").read_text())
     for article in articles:
-        extra = supplements.get(article["url"], {})
-        for feature in article["features"]:
-            text = extra.get("details", {}).get(feature["feature"])
-            if text:
-                feature.update(detail=text, detail_source=extra["source"])
+        overrides = verified.get(article["url"], {}).get("poster_details", {})
+        for f in article["features"]:
+            if f["feature"] in overrides:
+                f.update(detail=overrides[f["feature"]], detail_method="verified")
+                f.pop("detail_source", None)
     tmp = OUTPUT.with_suffix(".tmp")
     tmp.write_text(json.dumps(articles, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     tmp.replace(OUTPUT)

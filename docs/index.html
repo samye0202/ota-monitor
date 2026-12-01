@@ -3,9 +3,9 @@
 <title>车企 OTA 功能查询</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6f8;color:#182432;font:16px/1.55 system-ui,sans-serif}main{max-width:1440px;margin:auto;padding:32px 4vw}h1{margin:0}header p{color:#536372}section{display:flex;gap:12px;flex-wrap:wrap;align-items:end}label{display:grid;gap:4px;font-size:.9rem}input,select,button{padding:8px;border:1px solid #aab5bf;border-radius:5px;background:white;color:inherit;font:inherit}button{cursor:pointer;background:#204b61;color:white}button:disabled{opacity:.55}article{overflow:auto;max-height:65vh}table{width:100%;border-collapse:separate;border-spacing:0;background:white;font-size:.93rem}th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #e0e5e9}th{position:sticky;top:0;background:#e4ebef;white-space:nowrap}td:first-child{white-space:nowrap}a{color:#165b82}#status{font-variant-numeric:tabular-nums}
-td:nth-child(6){min-width:15em;max-width:34em}td:last-child{min-width:9em}
+td:nth-child(6){white-space:pre-line;min-width:15em;max-width:34em}td:last-child{min-width:9em}
 </style>
-<main><header><h1>车企 OTA 功能查询</h1><p>汽车之家报道的功能线索，按报道日期排列。功能及分类由规则提取，可打开原文复核。</p></header>
+<main><header><h1>车企 OTA 功能查询</h1><p>汽车之家报道的功能线索，按报道日期排列。具体更新内容取自配图中功能标题下的文字。</p></header>
 <section aria-label="筛选条件">
 <label>关键词<input id="q" type="search" placeholder="地图出行 Agent"></label>
 <label>品牌<select id="brand"><option value="">全部品牌</option></select></label>
@@ -21,7 +21,7 @@ const inputs = ["q","brand","domain","start","end"].map(byId);
 const normalize = s => s.toLowerCase().replace(/\s+/g,"");
 let rows = [], shown = [];
 function columns(r) {
-  return [r.date,r.brand,r.version || "未说明",r.action,r.feature,r.detail || "暂未提取到更具体的说明",r.domains.join("、"),r.title,r.url,r.detail_source || ""];
+  return [r.date,r.brand,r.version || "未说明",r.action,r.feature,r.detail || "暂无配图说明",r.domains.join("、"),r.title,r.url,r.detail_source || ""];
 }
 function render() {
   const [query,brand,domain,start,end] = inputs.map(el => el.value);
@@ -37,7 +37,7 @@ function render() {
     link.href = row.url; link.textContent = row.title; link.target = "_blank"; link.rel = "noopener noreferrer";
     const sources = tr.insertCell(); sources.append(link);
     if (row.detail_source) {
-      const extra = document.createElement("a"); extra.href = row.detail_source; extra.target = "_blank"; extra.rel = "noopener noreferrer"; extra.textContent = "补充报道";
+      const extra = document.createElement("a"); extra.href = row.detail_source; extra.target = "_blank"; extra.rel = "noopener noreferrer"; extra.textContent = "说明配图";
       sources.append(document.createElement("br"),extra);
     }
   }
@@ -49,7 +49,7 @@ function csvCell(value) {
   return '"' + text.replaceAll('"','""') + '"';
 }
 byId("download").onclick = () => {
-  const lines = [["报道日期","品牌","OTA版本","变化","功能","具体更新内容","功能域","报道标题","原文链接","补充报道链接"],...shown.map(columns)];
+  const lines = [["报道日期","品牌","OTA版本","变化","功能","具体更新内容","功能域","报道标题","原文链接","说明配图链接"],...shown.map(columns)];
   const blob = new Blob(["\uFEFF" + lines.map(line => line.map(csvCell).join(",")).join("\r\n")],{type:"text/csv;charset=utf-8"});
   const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "OTA功能明细.csv"; a.click();
   setTimeout(() => URL.revokeObjectURL(a.href),1000);
