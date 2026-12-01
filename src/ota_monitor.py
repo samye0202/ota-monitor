@@ -102,12 +102,21 @@ def collect(item, headers):
     day, title, url = item
     parser = Paragraphs()
     html = fetch(url, headers)
-    parser.feed(html)
+    # Hydrated articles store full body markup (including lazy-loaded images)
+    # separately from their rendered preview and recommendation feed.
+    payload = re.search(r'<script[^>]*\bid="__NEXT_DATA__"[^>]*>(.*?)</script>', html, re.S)
+    body = ""
+    if payload:
+        props = json.loads(payload[1]).get("props", {}).get("pageProps", {})
+        body = (props.get("articleContent") or {}).get("content") or ""
+    parser.feed(body or html)
     candidates = features(parser.paragraphs)
     # Restrict images to the news body, excluding headers and recommendations.
     anchors = list(re.finditer(r'<p\b[^>]*\beditor-paragraph\b[^>]*>', html, re.I))
     pictures = Paragraphs()
-    if anchors:
+    if body:
+        pictures = parser
+    elif anchors:
         stop = re.search(r'</article>|class=["\'][^"\']*(?:article-footer|article-bottom|recommend)', html[anchors[-1].end():], re.I)
         end = anchors[-1].end() + stop.start() if stop else html.find("<script", anchors[-1].end())
         pictures.feed(html[anchors[0].start():end if end > 0 else len(html)])
@@ -123,7 +132,7 @@ def collect(item, headers):
     brand = brand or next((b for alias, b in ALIASES.items() if alias in title), "待识别")
     version = re.search(r"\bOTA\s*[vV]?\s*(\d+(?:\.\d+)+)", title, re.I)
     return dict(date=day, title=title, url=url, brand=brand, version=version[1] if version else "",
-                features=candidates, poster_checked=bool(pictures.images))
+                features=candidates, poster_checked=bool(body or any(urls)))
 
 
 def main():

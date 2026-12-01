@@ -20,9 +20,9 @@ def image_url(attrs, article):
         url = urlsplit(urljoin(article, attrs.get(key) or ""))
         if url.path.endswith("/_next/image"):
             url = urlsplit(urljoin(article, parse_qs(url.query).get("url", [""])[0]))
-        if url.scheme == "https" and (url.hostname or "").endswith(".autoimg.cn") and re.search(
+        if url.scheme in {"http", "https"} and (url.hostname or "").endswith(".autoimg.cn") and re.search(
                 r"\.(?:jpe?g|png|webp)(?:$|[!/])", url.path, re.I):
-            return url.geturl()
+            return url._replace(scheme="https").geturl()
     return None
 
 
@@ -33,7 +33,7 @@ def compact(text):
 def poster_lines(raw):
     with Image.open(io.BytesIO(raw)) as original:
         w, h = original.size
-        if w < 300 or h < w or w * h > 55_000_000:
+        if w < 300 or h < 150 or w * h > 55_000_000:
             return []
         image = ImageOps.grayscale(original)
         if w < 1000:
@@ -74,7 +74,7 @@ def blocks(lines, features):
         previous = bottom
         for y, end, text in lines[i + 1:]:
             key = compact(text)
-            if (not key or key in titles or key.strip("◆♦") in BADGES or
+            if (len(key) < 2 or key in titles or key.strip("◆♦") in BADGES or
                     any(marker in key for marker in STOP) or y - previous > 1.6 * height or
                     end - y > 0.94 * height or len(body) == 12):
                 break
