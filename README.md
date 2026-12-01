@@ -15,7 +15,7 @@ python -m http.server 8000 --directory docs
 
 ## 自动更新
 
-`Update OTA monitor` 每天北京时间 09:15 计划运行，写回 `docs/updates.json`。GitHub Pages 的发布来源选 main 分支的 /docs 目录即可展示网页。旧的飞书推送任务和它的历史文件独立运行。
+`Update OTA monitor` 每周三北京时间 09:15 计划运行，写回 `docs/updates.json`。GitHub Pages 的发布来源选 main 分支的 /docs 目录即可展示网页。网页采集也支持手动运行。旧的飞书推送任务仅手动运行，历史记录独立保存。
 
 ## 数据口径
 

@@ -2,15 +2,9 @@ name: Update OTA monitor
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "config/**"
-      - "src/**"
-      - ".github/workflows/update-monitor.yml"
   schedule:
-    # 01:15 UTC = 09:15 Beijing time
-    - cron: "15 1 * * *"
+    # Wednesday 01:15 UTC = 北京时间每周三 09:15
+    - cron: "15 1 * * 3"
 
 concurrency:
   group: ota-report-publish

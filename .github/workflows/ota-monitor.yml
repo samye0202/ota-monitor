@@ -1,9 +1,6 @@
 name: OTA竞品监控
 
 on:
-  schedule:
-    # 每天北京时间 9:00 运行 (UTC 1:00)
-    - cron: '0 1 * * *'
   workflow_dispatch:
     inputs:
       manual_trigger:
