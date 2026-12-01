@@ -1,0 +1,4203 @@
+[
+ {
+  "date": "2026-11-19",
+  "title": "56项升级功能 铂智7迎OTA升级 新增哨兵模式和三点式掉头等",
+  "url": "https://www.autohome.com.cn/news/202611/1318442.html",
+  "brand": "广汽丰田",
+  "version": "",
+  "features": [
+   {
+    "feature": "智能卫士（哨兵模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "三点式调头",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "3D车控桌面",
+    "action": "新增",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "护航模式记忆",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "HUD转向补盲泛红提示",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "动画效果",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "全景显示效果",
+    "action": "新增",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "节日彩蛋",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "辅助驾驶闪灯提醒",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "泊车时挡位切换体验",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "INP跟车体验",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "智能泊车辅助车位选中逻辑",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "升级包括升级P挡驻车时车内静谧性",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "提升车道偏离干预时舒适性",
+    "action": "优化",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "泊车性能",
+    "action": "优化",
+    "domains": [
+     "智能驾驶",
+     "性能稳定性"
+    ]
+   },
+   {
+    "feature": "全景画面效果",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "星闪钥匙",
+    "action": "优化",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "卡片钥匙",
+    "action": "优化",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "蓝牙钥匙使用体验",
+    "action": "优化",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "减少转向系统特殊路面下的转向噪音",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-17",
+  "title": "新增哨兵模式/激情模式等 日产N6迎OTA升级",
+  "url": "https://www.autohome.com.cn/news/202611/1318404.html",
+  "brand": "日产",
+  "version": "",
+  "features": [
+   {
+    "feature": "哨兵模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "全域智能防晕车模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "激情模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "导航体验",
+    "action": "优化",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "网易云音乐",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "小憩助眠模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "主驾Face ID人脸识别",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "导航版本",
+    "action": "优化",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "Ver.850",
+    "action": "升级至",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "小程序界面",
+    "action": "升级至",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "腾讯云游戏2.0",
+    "action": "升级至",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "车机系统性能",
+    "action": "升级至",
+    "domains": [
+     "性能稳定性"
+    ]
+   },
+   {
+    "feature": "辅助驾驶性能",
+    "action": "升级至",
+    "domains": [
+     "智能驾驶",
+     "性能稳定性"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-11",
+  "title": "新增关门离车泊入/双驾驶风格 理想OTA 8.7版本正式推送",
+  "url": "https://www.autohome.com.cn/news/202611/1318291.html",
+  "brand": "理想",
+  "version": "",
+  "features": [
+   {
+    "feature": "更多个性化玩法",
+    "action": "增加",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "关门离车泊入",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "语音指定车位方向",
+    "action": "支持",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "自定义调节",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "两种辅助驾驶风格可选：高效模式提速快",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "变道动作积极",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "园区路线展示",
+    "action": "新增",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "直接选择车位并一键导航",
+    "action": "支持",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "AI文稿",
+    "action": "上线",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "AudioVivid菁彩声专区",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "声场层次",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自定义音视频",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "多款预设彩蛋任务",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-10",
+  "title": "新增露营/宠物模式、座椅记忆等功能 奇瑞风云T7迎来OTA更新",
+  "url": "https://www.autohome.com.cn/news/202611/1318264.html",
+  "brand": "奇瑞",
+  "version": "",
+  "features": [
+   {
+    "feature": "模糊语义识别能力",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "周边推荐",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "多角色小奇畅聊",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "主驾座椅记忆",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "预设3组座椅位置",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "两大特色模式：露营模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "宠物模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "语音一键开启",
+    "action": "支持",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "萌宠互动动态壁纸",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "AIoT应用",
+    "action": "上线",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "连接儿童座椅",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "车载冰箱等智能外设",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "语音功能清单",
+    "action": "优化",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "自适应巡航文字提示",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "远程车辆位置确认",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "远程后备厢解闭锁",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "交流慢充体验",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-06",
+  "title": "VLA2.5/地图出行Agent/智能油电2.0等 理想汽车OTA 9.2开启推送",
+  "url": "https://www.autohome.com.cn/news/202611/1318205.html",
+  "brand": "理想",
+  "version": "",
+  "features": [
+   {
+    "feature": "马赫VLA 2.5",
+    "action": "升级至",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "手车互联",
+    "action": "新增",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "任务大师个性化音视频",
+    "action": "带来",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "地图出行Agent",
+    "action": "带来",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "氛围空间Agent",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "Apple CarPlay",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "HUAWEI HiCar",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "ICCOA Carlink三大主流互联协议",
+    "action": "支持",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "自定义音效",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "上传专属视频",
+    "action": "支持",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "智能油电2.0模式",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-03",
+  "title": "新增哨兵模式定时、小窗CarPlay等多项功能 仰望U8推送OTA更新",
+  "url": "https://www.autohome.com.cn/news/202611/1318138.html",
+  "brand": "仰望",
+  "version": "",
+  "features": [
+   {
+    "feature": "新增",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "智能用车体验",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "哨兵模式自定义时段开启及信任地点",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "设置保留电量阈值",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "易四方2D与3D界面记忆",
+    "action": "新增",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "中控屏桌面时钟小组件",
+    "action": "新增",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "自定义摆放位置",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "声场聚焦智能模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "辅助驾驶问题反馈按键",
+    "action": "增加",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "下车泊入车门未关车外语音播报",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "振动提醒",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "弯道超速提醒设置项",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "云辇3D车模",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "还原车身原色的实体建模",
+    "action": "升级为",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "界面背景",
+    "action": "优化",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "3D动效",
+    "action": "增加",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "汽水音乐图标",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "座椅通风加热上下电记忆",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "语音控制外后视镜换向",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-03",
+  "title": "超60项升级 全新蔚来ES8/ES9/ET9即日起推送Cedar雪松1.6.0版",
+  "url": "https://www.autohome.com.cn/news/202611/1318131.html",
+  "brand": "蔚来",
+  "version": "",
+  "features": [
+   {
+    "feature": "升级",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "了智能地形模式",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "碎石",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "沙地",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "泥地等场景下的驾驶模式自适应调节",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "行程轨迹记忆",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-11-03",
+  "title": "覆盖300/400/500等多款车型  辅助驾驶为重点 坦克OTA开启推送",
+  "url": "https://www.autohome.com.cn/news/202611/1318127.html",
+  "brand": "坦克",
+  "version": "",
+  "features": [
+   {
+    "feature": "大量",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "漫游泊车",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "无图地下停车场自主寻位",
+    "action": "支持",
+    "domains": [
+     "智能驾驶",
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "三点式掉头",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "驾驶员失能靠边停车功能：高速行驶时",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "风险场景主动闪灯鸣笛",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "灵动转向",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "洗车模式",
+    "action": "增加",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "救援模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "独立开关",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自由拼搭",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自定义车身颜色",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "时钟样式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "微剧分区",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "弹幕",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "镜像模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "传图设壁纸",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "地址流转",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "手机桌面模式",
+    "action": "新增",
+    "domains": [
+     "座舱交互",
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "通用屏幕镜像投屏",
+    "action": "新增",
+    "domains": [
+     "座舱交互",
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "NFC一碰投屏",
+    "action": "支持",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "能力",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "2.0版本",
+    "action": "升级至",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "密码加密",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "未锁车APP推送提醒",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "车机端一键停止充电开关",
+    "action": "新增",
+    "domains": [
+     "能源补给"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-27",
+  "title": "9项新增功能 2项优化！方程豹钛7第六次OTA开启推送",
+  "url": "https://www.autohome.com.cn/news/202610/1318005.html",
+  "brand": "方程豹",
+  "version": "",
+  "features": [
+   {
+    "feature": "一键无痕开关",
+    "action": "增加",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "选择本次行程",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "一天内",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "三天内",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "全部四个清理时段",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "“接听电话时允许导航播报”设置",
+    "action": "新增",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "预约启停能力",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自定义开启周期",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "车机内直接缴费",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "绕行距离",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "绕行耗时标注",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "智慧寻车开关",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-27",
+  "title": "新增记忆泊车自定义限速调节等 2027款零跑C系车型陆续推送OTA",
+  "url": "https://www.autohome.com.cn/news/202610/1317997.html",
+  "brand": "零跑",
+  "version": "",
+  "features": [
+   {
+    "feature": "记忆泊车自定义限速调节",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "泊入辅助",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "360影像后视镜调节入口",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "娱乐应用杜比全景声专区",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "后排娱乐屏儿童空间应用",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "声纹守护",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "车辆长期离线提醒等",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "泊车辅助体验",
+    "action": "优化",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "后排娱乐屏应用适配",
+    "action": "优化",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "语音免唤醒",
+    "action": "优化",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "超拟人音色",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "零重力座椅控制",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "手机App充电信息展示",
+    "action": "优化",
+    "domains": [
+     "能源补给",
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "氛围灯音乐律动",
+    "action": "优化",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "氛围灯控制",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "哨兵模式性能",
+    "action": "优化",
+    "domains": [
+     "性能稳定性"
+    ]
+   },
+   {
+    "feature": "权限设置",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-26",
+  "title": "新增离车泊入等20项功能 传祺向往M8 PHEV L迎来全新OTA升级",
+  "url": "https://www.autohome.com.cn/news/202610/1317980.html",
+  "brand": "传祺",
+  "version": "",
+  "features": [
+   {
+    "feature": "功能和6项",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "升级",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "两项",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "通过手机遥控车辆泊入",
+    "action": "支持",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "泊出",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "三项",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "一项体验",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "的AI生活服务可以让语音助手\"小祺\"根据距离",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "口味",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "价格等条件为用户筛选餐厅",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "的用户反馈入口",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "说出\"你好小祺",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "建议",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "的后排语音锁车功能则允许车辆在停车状态下",
+    "action": "新增",
+    "domains": [
+     "智能驾驶",
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "的还有车机交互体验",
+    "action": "优化",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "音乐播放组件",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "自定义添加",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "桌面三指滑动交互动作",
+    "action": "新增",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "了冰箱工作状态显示",
+    "action": "增加",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "和三项",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "的原地补电功能开关",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "方面",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "\"星源混动\"：原来的AI-ECO",
+    "action": "升级为",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "超级增程功能合并为智能（AI-ECO）模式",
+    "action": "升级为",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "最新版本",
+    "action": "升级至",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-23",
+  "title": "座舱/安全/出行等多功能新增 阿维塔迎来OTA升级",
+  "url": "https://www.autohome.com.cn/news/202610/1317945.html",
+  "brand": "阿维塔",
+  "version": "",
+  "features": [
+   {
+    "feature": "电子萌宠“塔可”",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "在App上传照片生成AI形象并同步至车机",
+    "action": "支持",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "星环屏宠物沉浸大卡",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "时钟卡片",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "灵动旋钮配件适配",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "支持手动触发闪灯鸣笛及车外喊话",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "离车不下电",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "百度地图",
+    "action": "支持",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "原生地图切换",
+    "action": "支持",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "组队出行",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "智能充电导航",
+    "action": "新增",
+    "domains": [
+     "导航与地图",
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "补能辅助",
+    "action": "新增",
+    "domains": [
+     "能源补给"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-23",
+  "title": "4项新增+3项优化 极狐阿尔法T6/S6迎OTA升级",
+  "url": "https://www.autohome.com.cn/news/202610/1317940.html",
+  "brand": "极狐",
+  "version": "",
+  "features": [
+   {
+    "feature": "和3项",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "雷石KTV",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "元境AI",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "AI手机精灵和“小狐同学”语音唤醒词",
+    "action": "新增",
+    "domains": [
+     "语音与 AI",
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "开机问候",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "黑夜模式显示",
+    "action": "优化",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "预装网易云音乐",
+    "action": "优化",
+    "domains": [
+     "娱乐生态"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-22",
+  "title": "聚焦智能辅助驾驶、智能座舱等 深蓝L06正式开启新一轮OTA推送",
+  "url": "https://www.autohome.com.cn/news/202610/1317929.html",
+  "brand": "深蓝",
+  "version": "",
+  "features": [
+   {
+    "feature": "多项",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "世界模型+强化学习",
+    "action": "引入",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "升级：遥控泊车辅助开放地面露天车位适用场景",
+    "action": "优化",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "开启分屏",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "AI闲聊",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "“深小闻”新闻智能体助手",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "文字",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "语音",
+    "action": "支持",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "视频多形式展示并标注新闻来源",
+    "action": "支持",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "灯光魔典/灯光秀（彩蛋箱",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "多款生态软件应用",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "手机",
+    "action": "优化",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "车机互联",
+    "action": "优化",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "支持HUAWEI HiCar",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "ICCOA Carlink",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "荣耀车联",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "融合桌面",
+    "action": "新增",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "无界互联的智能体验",
+    "action": "带来",
+    "domains": [
+     "语音与 AI",
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "\"车控家\"车家互联",
+    "action": "新增",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "绑定海尔/美的家居品牌账号",
+    "action": "支持",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "两项",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "蓝牙诊断功能可在蓝牙钥匙连接失败时",
+    "action": "新增",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "蓝牙感应解闭锁开关",
+    "action": "新增",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "自动开启哨塔模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-22",
+  "title": "蔚来EC6迎来OTA升级！新增EP Mode赛道模式！提升驾控体验！",
+  "url": "https://www.autohome.com.cn/news/202610/1317917.html",
+  "brand": "蔚来",
+  "version": "",
+  "features": [
+   {
+    "feature": "了EP Mode赛道模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "180kW直流快充",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "3.3kW对外放电",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-20",
+  "title": "新增2项功能 8项功能优化 极狐问道V9迎来OTA升级",
+  "url": "https://www.autohome.com.cn/news/202610/1317883.html",
+  "brand": "极狐",
+  "version": "",
+  "features": [
+   {
+    "feature": "晕车舒缓驾驶模式记忆",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "预约充电提示两项",
+    "action": "新增",
+    "domains": [
+     "能源补给"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-17",
+  "title": "30项功能更新 辅助驾驶+智能座舱 乐道椰子智能系统3.3.0版本升级",
+  "url": "https://www.autohome.com.cn/news/202610/1317827.html",
+  "brand": "乐道",
+  "version": "",
+  "features": [
+   {
+    "feature": "K歌悬浮球打分",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "歌神榜栏目",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "停车场导航",
+    "action": "新增",
+    "domains": [
+     "智能驾驶",
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "360影像全屏模式及尾门防撞提醒等实用",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "的语音控制功能更丰富",
+    "action": "支持",
+    "domains": [
+     "语音与 AI"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-16",
+  "title": "辅助驾驶+智能座舱 新增/优化16项功能 别克至境L7增程版OTA升级",
+  "url": "https://www.autohome.com.cn/news/202610/1317800.html",
+  "brand": "待识别",
+  "version": "",
+  "features": [
+   {
+    "feature": "“语音融合手势控制”",
+    "action": "引入",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "自动紧急转向",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "窄路多把掉头",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "智绘泊车",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "行车辅助自恢复",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "“智绘泊车”与“窄路多把掉头”",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "语音融合手势控制",
+    "action": "引入",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "主副驾座椅移动",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "加热及车窗升降",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "中控分屏",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "滑动自由调整比例",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自动紧急转向（AES）",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "纸箱",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "三角牌等常见道路障碍物识别能力",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-14",
+  "title": "优化园区辅助领航泊车等8项功能 昊铂A800推送全新OTA升级",
+  "url": "https://www.autohome.com.cn/news/202610/1317768.html",
+  "brand": "昊铂",
+  "version": "",
+  "features": [
+   {
+    "feature": "体验可前往广汽昊铂APP查看",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "进入",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "该功能的园区后",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "离车泊入",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "智驾SR的地库车位及道路显示半径由50米扩大至250米",
+    "action": "优化",
+    "domains": [
+     "智能驾驶",
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "了倒车动态风险提示",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "针对行人",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "非机动车的风险预警",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "四项",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "能力：一是导航途中",
+    "action": "新增",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "快捷搜索",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "途经点编辑",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "常用地点收藏夹",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "收藏车位星标",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "星星标识",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "底部工具栏自定义",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "AI-MOTION APP：全新AI-MOTION APP",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "便捷转弯：低速转弯时智能控制车辆缩小转弯半径",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-14",
+  "title": "升级涵盖智能座舱等 firefly萤火虫推送Aster紫菀2.1.0版本",
+  "url": "https://www.autohome.com.cn/news/202610/1317767.html",
+  "brand": "萤火虫",
+  "version": "",
+  "features": [
+   {
+    "feature": "有麦k歌并针对QQ音乐",
+    "action": "增加",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "播客类应用",
+    "action": "增加",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "音源显示体验方面进行升级",
+    "action": "增加",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "惊喜问候",
+    "action": "增加",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "尾门开启空间提醒",
+    "action": "增加",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "等待提示",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-13",
+  "title": "零跑C系部分车型迎来OTA升级！具备激光雷达车型增城市领航辅助！",
+  "url": "https://www.autohome.com.cn/news/202610/1317726.html",
+  "brand": "零跑",
+  "version": "",
+  "features": [
+   {
+    "feature": "城市导航辅助",
+    "action": "新增",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "泊入辅助",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "后排娱乐屏",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "儿童空间应用",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "车辆长期离线提醒",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "娱乐应用",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "杜比全景声专区",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "洗车模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "重磅的城市领航辅助",
+    "action": "带来",
+    "domains": [
+     "智能驾驶"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-10",
+  "title": "19项新增功能 传祺向往M8 PHEV宗师激光雷达版推OTA升级",
+  "url": "https://www.autohome.com.cn/news/202610/1317676.html",
+  "brand": "传祺",
+  "version": "",
+  "features": [
+   {
+    "feature": "功能和4项",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "升级",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自定义泊车",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "离车泊入辅助",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "代客泊车辅助",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "低三档车速调节",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "垂直/斜列车位泊出",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "融合泊车辅助车头泊入",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "HUAWEI HiCar手机互联",
+    "action": "新增",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "车端语音调用DeepSeek的能力",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "AI智能推荐服务",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "售后服务入口",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "场景大师",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "QQ音乐",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "网易云音乐的音质设置",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "哨兵模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "加速踏板防误踩",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "主动安全功能FCTB/RCTB碰撞预警",
+    "action": "新增",
+    "domains": [
+     "性能稳定性"
+    ]
+   },
+   {
+    "feature": "收费站选道通行",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "了LCC拥堵跟车体验",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "限速逻辑策略",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "立即升级",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "预约升级",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "夜间自动升级三种模式",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "最新版本方可使用",
+    "action": "升级至",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-09",
+  "title": "升级智能防晕车和辅助驾驶模式可选！埃安N60将迎来第四次OTA！",
+  "url": "https://www.autohome.com.cn/news/202610/1317653.html",
+  "brand": "埃安",
+  "version": "",
+  "features": [
+   {
+    "feature": "智能防晕车模式",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "三挡辅助驾驶模式可选",
+    "action": "带来",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "三挡智能泊车模式可选",
+    "action": "带来",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "苹果CarPlay手机互联",
+    "action": "新增",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "城市导航辅助",
+    "action": "支持",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "高速导航辅助等高阶辅助驾驶",
+    "action": "支持",
+    "domains": [
+     "智能驾驶",
+     "导航与地图"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-10-08",
+  "title": "岚图多款车型将迎OTA升级！支持智控灵动旋钮！分享使用体验有礼",
+  "url": "https://www.autohome.com.cn/news/202610/1317633.html",
+  "brand": "岚图",
+  "version": "",
+  "features": [
+   {
+    "feature": "智控灵动旋钮",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "智控灵动旋钮的OTA版本号",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "具体实现功能有所不同",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-30",
+  "title": "新增手势泊出功能！享界S9/S9T推出国庆OTA升级！",
+  "url": "https://www.autohome.com.cn/news/202609/1317521.html",
+  "brand": "享界",
+  "version": "",
+  "features": [
+   {
+    "feature": "手势泊出",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "充电站分时电价显示",
+    "action": "新增",
+    "domains": [
+     "导航与地图",
+     "座舱交互",
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "调音魔方",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "汽水音乐应用",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "车外扬声器/车外喊话",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "智慧生活应用",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "组队出行功能",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-30",
+  "title": "辅助驾驶高阶版车型升级项目多！智界R7/S7推出国庆OTA升级！",
+  "url": "https://www.autohome.com.cn/news/202609/1317515.html",
+  "brand": "智界",
+  "version": "",
+  "features": [
+   {
+    "feature": "充电站分时电价显示",
+    "action": "新增",
+    "domains": [
+     "导航与地图",
+     "座舱交互",
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "园区内导航至充电车位",
+    "action": "新增",
+    "domains": [
+     "导航与地图",
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "汽水音乐应用",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "领航辅助途经点设置",
+    "action": "优化",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "充电车位闲忙显示",
+    "action": "优化",
+    "domains": [
+     "座舱交互",
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "充电站收费信息显示",
+    "action": "优化",
+    "domains": [
+     "导航与地图",
+     "座舱交互",
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "高速服务区卡片信息显示",
+    "action": "优化",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "的领航者勋章页签是针对智界R7(参数|询价) 24/25款Pro车型而设",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "的汽水音乐应用是针对智界R7/S7全系车型而设",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-30",
+  "title": "覆盖品牌旗下多款车型！问界推出国庆版本OTA升级！",
+  "url": "https://www.autohome.com.cn/news/202609/1317512.html",
+  "brand": "问界",
+  "version": "",
+  "features": [
+   {
+    "feature": "百度地图",
+    "action": "新增",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "调音魔方",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "语音急停",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "ARHUD箭头主题",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "ARHUD警告光晕",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "三款迎宾灯效/四款情景灯语",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "Wifi热点",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "iPhone投屏",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "DLNA投屏",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "车外喊话功能",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "多项实用",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-26",
+  "title": "极狐阿尔法T5迎来OTA升级 5项新增功能/1项功能优化调整",
+  "url": "https://www.autohome.com.cn/news/202609/1317439.html",
+  "brand": "极狐",
+  "version": "",
+  "features": [
+   {
+    "feature": "功能与1项",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "功能方面",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "手机互联能力",
+    "action": "新增",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "CarLink",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "CarPlay",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "华为HiCar",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "APA泊出辅助",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "RPA遥控泊车辅助",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "车辆自动泊出车位",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "在车外通过手机遥控车辆完成泊车操作",
+    "action": "支持",
+    "domains": [
+     "智能驾驶",
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "哨兵模式远程控制",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "HUD导航红绿灯读秒",
+    "action": "新增",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "的安全隐患",
+    "action": "带来",
+    "domains": [
+     "性能稳定性"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-25",
+  "title": "问界国庆版本OTA升级！新增充电站分时电价显示！",
+  "url": "https://www.autohome.com.cn/news/202609/1317435.html",
+  "brand": "问界",
+  "version": "",
+  "features": [
+   {
+    "feature": "导航补能",
+    "action": "带来",
+    "domains": [
+     "导航与地图",
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "交互体验",
+    "action": "带来",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "座舱娱乐多项",
+    "action": "带来",
+    "domains": [
+     "座舱交互",
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "中控转向灯激活影像大小自定义",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "多档位缩放",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "按沿途",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "周边",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "目的地三类维度搜索途经点",
+    "action": "支持",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "直接编辑修改",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "实时对讲",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "充电站分时电价显示",
+    "action": "新增",
+    "domains": [
+     "导航与地图",
+     "座舱交互",
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "百度地图",
+    "action": "上线",
+    "domains": [
+     "导航与地图"
+    ]
+   },
+   {
+    "feature": "调音魔方",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自定义车机壁纸",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "空间音频",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "iPhone手机镜像投屏",
+    "action": "新增",
+    "domains": [
+     "娱乐生态",
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "DLNA投屏",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "车外扬声器外放音频",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "车外喊话",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "迎宾灯效自定义",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "Wi-Fi热点",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-21",
+  "title": "尊享款新增车机网联功能！五菱缤果Pro迎来OTA升级！",
+  "url": "https://www.autohome.com.cn/news/202609/1317323.html",
+  "brand": "待识别",
+  "version": "",
+  "features": [
+   {
+    "feature": "车机网联",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "语音控制车辆",
+    "action": "支持",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "3.3kW外放电",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-19",
+  "title": "猛士M817迎来OTA升级 升级搭载华为乾崑智驾ADS 5",
+  "url": "https://www.autohome.com.cn/news/202609/1317282.html",
+  "brand": "猛士",
+  "version": "",
+  "features": [
+   {
+    "feature": "红绿灯识别",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "路口连续通行",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自主超车变道",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "就近泊车",
+    "action": "支持",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "沿途车位快速泊入",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "了自动防追尾辅助",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "终点就近泊车",
+    "action": "支持",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "星星充电",
+    "action": "支持",
+    "domains": [
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "特来电等合作运营商部分车场",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "园区内部途经点",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "组队",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "切换「无/辅助驾驶/车身姿态/越野参数」",
+    "action": "支持",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "转向影像",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "倒车影像投射",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "冰雪环境显示效果",
+    "action": "优化",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "全时四驱开关",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "智慧场景",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自动触发或手动执行",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "主驾单独解锁保护",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-19",
+  "title": "全景影像新增后视镜调节入口 零跑A10迎来OTA升级",
+  "url": "https://www.autohome.com.cn/news/202609/1317275.html",
+  "brand": "零跑",
+  "version": "",
+  "features": [
+   {
+    "feature": "新增",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "后视镜调节快捷按键",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "车速自定义设置",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "车位收藏能力",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "收藏常用车位",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自动泊车算法",
+    "action": "优化",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "泊车路径规划",
+    "action": "优化",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "行人场景制动策略",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "支持路口驶入直行待行区",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "模式切换",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "声纹守护",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "按应用查看",
+    "action": "支持",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "管理权限使用状态",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "高温",
+    "action": "升级为",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "低温",
+    "action": "升级为",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "关闭三档调节",
+    "action": "升级为",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "的误报警",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "适配酷我音乐",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "车辆长期离线提醒",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "两款应用：腾讯云游戏",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "芒果TV",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "触控",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "蓝牙手柄操作",
+    "action": "支持",
+    "domains": [
+     "连接与账号"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-18",
+  "title": "28项升级 豆包大模型上车/三模式牵引力控制 特斯拉最新OTA推送",
+  "url": "https://www.autohome.com.cn/news/202609/1317253.html",
+  "brand": "特斯拉",
+  "version": "",
+  "features": [
+   {
+    "feature": "车载豆包大模型语音助手",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "大量",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自然流畅对话",
+    "action": "支持",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "实时信息问答",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自动",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "湿滑路面",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "脱困辅助三种模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "快捷操作",
+    "action": "增加",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "快捷登录",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "家长控制",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "夜间驻车自动安装更新",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自定义缩放",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "贴纸表情",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-17",
+  "title": "图灵Max用户将迎来VLA 2.0 Lite版本 小鹏XOS 6.3.0版本开启推送",
+  "url": "https://www.autohome.com.cn/news/202609/1317228.html",
+  "brand": "小鹏",
+  "version": "",
+  "features": [
+   {
+    "feature": "的全新体验",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "Omni多模态模型",
+    "action": "升级为",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "泊车",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "车头泊入/车尾泊出",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "泊入过程中也能切换离车泊入",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "控制中心全屏下拉",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-16",
+  "title": "新增多项实用功能！仰望U9迎来全新OTA升级推送！",
+  "url": "https://www.autohome.com.cn/news/202609/1317199.html",
+  "brand": "仰望",
+  "version": "",
+  "features": [
+   {
+    "feature": "多项实用",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自动录制",
+    "action": "增加",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "手机App",
+    "action": "增加",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "车辆设置",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "哨兵模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "自定义时段开启",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-16",
+  "title": "AI超级智能体迪迪虾上线 腾势Z9GT开启新一轮OTA升级",
+  "url": "https://www.autohome.com.cn/news/202609/1317193.html",
+  "brand": "腾势",
+  "version": "",
+  "features": [
+   {
+    "feature": "了迪迪虾",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "生态智能体服务",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "迪迪虾AI空间",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "迪迪虾人设",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "迪迪虾技能",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "迪迪虾记忆",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "导航智能体服务",
+    "action": "新增",
+    "domains": [
+     "导航与地图",
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "了用车问答智能体服务",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "车控智能体服务",
+    "action": "新增",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "氛围灯联动空调温度调节仪式感",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "行车能耗分布显示功能并且针对闪充体验",
+    "action": "新增",
+    "domains": [
+     "座舱交互",
+     "能源补给"
+    ]
+   },
+   {
+    "feature": "驾乘体验",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "驾驶稳定性等方面进行提升",
+    "action": "新增",
+    "domains": [
+     "性能稳定性"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-16",
+  "title": "正式推送“迪迪虾”AI智能体！腾势N9闪充版迎来OTA 1.2.0升级！",
+  "url": "https://www.autohome.com.cn/news/202609/1317186.html",
+  "brand": "腾势",
+  "version": "",
+  "features": [
+   {
+    "feature": "陪聊",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "点单",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "订酒店",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "AI智能体个性化设置",
+    "action": "带来",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "AI技能库",
+    "action": "带来",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "导航智能体",
+    "action": "带来",
+    "domains": [
+     "导航与地图",
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "云辇底盘自定义调校",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-16",
+  "title": "“迪迪虾”AI智能体上新！第二代腾势D9迎来OTA升级！",
+  "url": "https://www.autohome.com.cn/news/202609/1317183.html",
+  "brand": "腾势",
+  "version": "",
+  "features": [
+   {
+    "feature": "多项",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "陪聊",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "点单",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "订酒店",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "AI智能体个性化设置",
+    "action": "支持",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "AI技能库",
+    "action": "支持",
+    "domains": [
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "导航智能体",
+    "action": "支持",
+    "domains": [
+     "导航与地图",
+     "语音与 AI"
+    ]
+   },
+   {
+    "feature": "闪充技术",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "车内带有11块屏幕",
+    "action": "支持",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "全系标配天神之眼5.0/双阀云辇-C减振器/定眩智能防晕车系统等配置",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-13",
+  "title": "华境S推送OTA升级 华为乾崑智驾ADS 5 Pro正式上车",
+  "url": "https://www.autohome.com.cn/news/202609/1317136.html",
+  "brand": "待识别",
+  "version": "",
+  "features": [
+   {
+    "feature": "20余项",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "三点式掉头能力",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "适配山野小路",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "乡村窄路场景",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "两项主动安全",
+    "action": "新增",
+    "domains": [
+     "性能稳定性"
+    ]
+   },
+   {
+    "feature": "了多项车机",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "舒适",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "4款配置",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "配置在目前现款车型的基础上",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "多项鸿蒙座舱",
+    "action": "新增",
+    "domains": [
+     "座舱交互"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-11",
+  "title": "无人机功能大升级！方程豹豹8迎来第七次OTA升级！",
+  "url": "https://www.autohome.com.cn/news/202609/1317114.html",
+  "brand": "方程豹",
+  "version": "",
+  "features": [
+   {
+    "feature": "无人机认证",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "功能可以一键控制无人机拍摄多张航拍",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "功能是控制无人机进行延时拍摄",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "功能是人工开关车顶无人机舱模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "功能是潜望模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "功能是无人机状态栏",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "了三足鼎行",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "功能是庭院模式",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "项目可以参看上图",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "了大量无人机应用",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-11",
+  "title": "马赫VLA 2.0上线！理想汽车OTA 8.6、OTA 9.1.1开启推送",
+  "url": "https://www.autohome.com.cn/news/202609/1317108.html",
+  "brand": "理想",
+  "version": "9.1.1",
+  "features": [
+   {
+    "feature": "指挥泊车",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "非划线车位识别",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "大屏转向影像",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "艺术相框",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "主动悬架游戏",
+    "action": "新增",
+    "domains": [
+     "娱乐生态"
+    ]
+   },
+   {
+    "feature": "方向",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-10",
+  "title": "埃安AION V开启OTA推送 增Momenta R6大模型/加速踏板防误踩辅助",
+  "url": "https://www.autohome.com.cn/news/202609/1317091.html",
+  "brand": "埃安",
+  "version": "",
+  "features": [
+   {
+    "feature": "功能与15处细节体验",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "探索埃安",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "声纹识别",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "2秒停顿识别",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "有麦",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "无麦两种模式",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "本地+云端双重存储",
+    "action": "升级为",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "中英文一键切换",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "810版本引擎",
+    "action": "升级至",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "顺路播报",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "红绿灯播报",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "临停违章提醒",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "主辅路识别",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "偏航检测能力",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "遥控泊车辅助",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "代客泊车辅助",
+    "action": "新增",
+    "domains": [
+     "智能驾驶"
+    ]
+   },
+   {
+    "feature": "安全靠边停车",
+    "action": "新增",
+    "domains": [
+     "智能驾驶",
+     "性能稳定性"
+    ]
+   },
+   {
+    "feature": "低速",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "倒车主动安全辅助",
+    "action": "新增",
+    "domains": [
+     "性能稳定性"
+    ]
+   },
+   {
+    "feature": "加速踏板防误踩辅助",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "的动力输出",
+    "action": "带来",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "高速ETC闸机自主通行",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-07",
+  "title": "奇瑞风云T11迎来第二次OTA推送 猎鹰700辅助驾驶再迭代",
+  "url": "https://www.autohome.com.cn/news/202609/1317009.html",
+  "brand": "奇瑞",
+  "version": "",
+  "features": [
+   {
+    "feature": "了窄路通行表现",
+    "action": "优化",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "多项实用",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "两大儿童乘车守护",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "燃油里程显示",
+    "action": "新增",
+    "domains": [
+     "座舱交互"
+    ]
+   },
+   {
+    "feature": "香氛动效",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "远程一键备车",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "“伯牙之音”智慧调音",
+    "action": "上线",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "远程诊断能力",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ },
+ {
+  "date": "2026-09-03",
+  "title": "新增跨屏点播/增强哨兵模式！腾势N9闪充版迎来OTA升级！",
+  "url": "https://www.autohome.com.cn/news/202609/1316941.html",
+  "brand": "腾势",
+  "version": "",
+  "features": [
+   {
+    "feature": "了一系列",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "跨屏点播",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "车家互联",
+    "action": "新增",
+    "domains": [
+     "连接与账号"
+    ]
+   },
+   {
+    "feature": "的爱奇艺跨屏点播功能是此次OTA升级的一大亮点",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "TCL",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "海信两个品牌",
+    "action": "新增",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "宠物安全座",
+    "action": "支持",
+    "domains": [
+     "性能稳定性"
+    ]
+   },
+   {
+    "feature": "九号电动滑板车",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   },
+   {
+    "feature": "美的双温冰箱等智能设备",
+    "action": "支持",
+    "domains": [
+     "待分类"
+    ]
+   }
+  ]
+ }
+]
