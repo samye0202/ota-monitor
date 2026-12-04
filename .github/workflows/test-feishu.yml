@@ -1,6 +1,8 @@
 name: Test one OTA record in Feishu
 on:
-  workflow_dispatch:
+  push:
+    branches: [diagnose/feishu-access-20261204]
+    paths: ['.github/workflows/test-feishu.yml']
 
 permissions:
   contents: read
@@ -63,6 +65,7 @@ jobs:
           article = next(a for a in reports if a["url"].endswith("/1318442.html"))
           feature = next(f for f in article["features"] if f["feature"] == "3D车控桌面")
           values = {"品牌": article["brand"], "OTA内容": feature["feature"] + "\n" + feature["detail"]}
+          print("Checking application authentication", flush=True)
           token = api("auth/v3/tenant_access_token/internal", {"app_id": os.environ["APP_ID"], "app_secret": os.environ["APP_SECRET"]})["tenant_access_token"]
           endpoint = f"bitable/v1/apps/{base}/tables/{table}/records"
           def plain(value):
@@ -72,15 +75,6 @@ jobs:
           def matches(fields):
               return all(plain(fields.get(k)) == v for k, v in values.items())
           query = {"page_size": 100, "field_names": json.dumps(list(values), ensure_ascii=False)}
-          while True:
-              page = api(endpoint, token=token, query=query)["data"]
-              if any(matches(row.get("fields", {})) for row in page["items"]):
-                  raise SystemExit("Matching record already exists. Skipped insertion.")
-              if not page.get("has_more"):
-                  break
-              query["page_token"] = page["page_token"]
-          created = api(endpoint, {"fields": values}, token)["data"]["record"]["record_id"]
-          saved = api(endpoint + "/" + created, token=token)["data"]["record"]
-          if not matches(saved["fields"]):
-              raise SystemExit("Created a record but read-back verification failed.")
-          print("Verified one new Feishu record: 广汽丰田 / 3D车控桌面")
+          print("Authentication succeeded; checking access to target records", flush=True)
+          api(endpoint, token=token, query={**query, "page_size": 1})
+          print("Reading target records succeeded.")
